@@ -6,7 +6,7 @@ A ready to use autoexec for Counter-Strike 2: keys, numpad buys, crosshairs and 
 
 **[⬇ Download](https://github.com/0uix/CS2-Custom-Config/archive/refs/heads/main.zip)**
 
-[About](#about) · [Install](#install) · [Controls](#controls) · [Buying](#buying) · [Crosshairs](#crosshairs) · [Make it yours](#make-it-yours) · [Credits](#credits)
+[About](#about) · [Install](#install) · [Controls](#controls) · [Buying](#buying) · [Crosshairs](#crosshairs) · [Modes](#warmup-practice-and-1v1) · [Make it yours](#make-it-yours) · [Credits](#credits)
 
 </div>
 
@@ -230,8 +230,19 @@ Type a name in console to apply it, or `clist` to see all of them. Codes are in 
 
 </details>
 
-## Practice
-Start an offline match with bots and type `tnade` in console. Settings are in [warmupsettings.cfg](0uix/warmupsettings.cfg).
+## Warmup, practice and 1v1
+Type these in the console. Type `mycommands` to see them in game.
+
+| Command | What it does |
+|---|---|
+| `warmup_dust2` | Deathmatch warmup with bots |
+| `practice_dust2` | Loads the map for grenade practice. When it has loaded, type `practice` |
+| `1v1` | 1v1 rules. Use it after your friend has joined |
+| `addbot` / `nobots` | Add a bot / remove all bots |
+
+Replace `dust2` with `mirage`, `inferno`, `nuke`, `ancient`, `anubis`, `overpass`, `train` or `vertigo`.
+
+**For a 1v1:** invite your friend to your lobby, start **Play → Practice** on any map, join opposite teams, then type `1v1`.
 
 ## Make it yours
 Open a file in Notepad, change the value between the quotes, save, and type `exec autoexec` in console.
